@@ -1,0 +1,36 @@
+name: question_helper
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.5+2
+  flutter_markdown: ^0.6.11
+  google_mlkit_commons: ^0.11.0  # Updated to the latest version
+  google_mlkit_text_recognition: ^0.15.0  # Updated to the latest version
+  image_picker: ^1.1.2  # Updated to the latest version
+  shared_preferences: ^2.2.2
+  http: ^1.4.0  # Updated to the latest version
+  device_preview: ^1.1.0 # Optional, for device testing UI
+  cupertino_icons: ^1.0.8
+  flutter_highlight: ^0.7.0  # Check for the latest version
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0  # Updated to the latest version
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/logo.png"
+
+flutter:
+  uses-material-design: true
